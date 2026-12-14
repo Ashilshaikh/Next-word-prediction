@@ -46,10 +46,9 @@ st.markdown("""
 .output-card{border:1px solid rgba(99,102,241,.28);border-radius:18px;padding:20px 24px;background:rgba(99,102,241,.08)}
 </style>
 """, unsafe_allow_html=True)
-st.markdown('<div class="eyebrow">WRITING ASSISTANT · NEXT WORD</div><div class="hero">', unsafe_allow_html=True)
+st.markdown('<div class="eyebrow">WRITING ASSISTANT · NEXT WORD</div>', unsafe_allow_html=True)
 st.title("Keep your thought going")
 st.markdown("Enter a phrase and choose how many words the model should suggest.", unsafe_allow_html=True)
-st.markdown("</div>", unsafe_allow_html=True)
 
 with st.form("next_word_form"):
     seed_text = st.text_area("Starting phrase", placeholder="For example: I am looking forward to", height=120, max_chars=1000)
